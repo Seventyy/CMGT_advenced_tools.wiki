@@ -33,3 +33,11 @@ Here we can see the results of tests performed on a 10,000 grass blade sample. T
 ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/691f603c-b2a8-4009-85cf-323d709e020d)
 
 In line with our expectations we can observe higher computation times for more complex meshes. Computationally, there is virtually no difference between 3, 5 and 9 vertex meshes, while visual appeal suffers greatly from lower complexity meshes. On the higher end we can observe an inverse situation. While there is no visual difference between vertex count of 65 and 129 computationally this jump costs us around 0.7% of frame time budget for a 60FPS game, witch is not as insignificant as it may sound. The whole graph shows us that performance is more or less proportional to the amount of vertices. There is roughly twice as much vertices in the 65 mesh than there is in 33 mesh and the jump in computation time is 50μs. Based on that, we should expect around a 100μs jump when going from 65 mesh to 129 mesh, that is indeed in line with the data.
+
+
+# Comparing grass blade count vs performance and visual appeal
+
+
+
+![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/d611b60c-5ecb-4f8c-96b4-f7961242f1cd)
+
