@@ -43,6 +43,8 @@ In line with our expectations we can observe higher computation times for more c
 
 # Comparing grass blade count vs performance and visual appeal
 
+Similarly to mesh complexity I have defined 7 values for amount of grass in the scene. Below are said 7 different amounts of grass with corresponding amounts given.
+
 | 1,250 | 2,500 | 5,000 |
 |---|---|---|
 | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/6a45d4a9-5c28-4385-bfff-de51ee402c4e) | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/58889402-6424-4f2b-8842-246dc9906e3f) | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/addc2f7e-221f-40f2-9c4e-d75eb5f04ba8) |
@@ -56,5 +58,7 @@ In line with our expectations we can observe higher computation times for more c
 | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/0b53e92c-306a-4fa5-b88b-f7aa66460439) | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/eb297ccb-d73c-466a-9d4a-26f51cbd8044) | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/677bfef7-92f4-4952-b8d4-22b71878e3ac) |
 
 
-![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/d611b60c-5ecb-4f8c-96b4-f7961242f1cd)
+
+![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/ab1824a4-87f1-44ba-90b4-f9ca093e31d3)
+
 
