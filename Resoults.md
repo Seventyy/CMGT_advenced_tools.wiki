@@ -7,6 +7,9 @@ Animating foliage can be a complex task in game development and there is a numbe
 Project is crated in 2D, using the Godot game engine and making use of MultiMeshInstance2D. Foliage consists of only grass, each grass blade is a separate instance of a mesh. Wind is a noise texture scrolling through the world and displacing grass meshes accordingly. Each grass blade bends in shape of quadratic function, depending on wind strength at given time at that point. Color of the blades also shits slightly depending on wind, grass blades squash a bit as well. The wind texture is a variation of cellular noise with a few octaves and domain warping. Grass blades do not use a texture, instead have a slight gradient to them, also applied by the shader. Shader allows to adjust wind direction, speed, frequency, winds affect on vertical and horizontal aspect of grass movement and more.
 
 # Comparing mesh complexity vs performance and visual appeal
+
+I have created seven different meshes for the grass blades and tested each one for visual appeal and performance. Below are those seven different complexities of grass blade with corresponding vertex count.
+
 | Vertex count per grass blade  | Image |
 |---|---|
 | 3 | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/2e8f8a9a-c6e4-4c03-8d9b-8ed9f78200ff) |
@@ -16,3 +19,9 @@ Project is crated in 2D, using the Godot game engine and making use of MultiMesh
 | 33 | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/2427c10b-a51b-467f-b4a1-5573f478f7d3) |
 | 65 | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/7ace9e11-5aa9-4fbd-82e0-76ae77053c75) |
 | 129 | ![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/cfede41f-2067-4794-b498-4e2b92adbde4) |
+
+As we can see the most drastic difference occurs between 3, 5 and 9 vertex meshes. The 3 vertex mesh is too simple to create an illusion of realistic grass and the 5 vertex mesh still lacks complexity, potentially being even worse because of a jarring snap in the middle of each blade. On the 9 vertex mesh we can still notice snapping of the blade if we look for it, but it is smooth enough to create an illusion of smooth flowing grass. The 17 vertex mesh is the first one where individual edges cannot be discerned even if explicitly looked for. Beyond this point there is very little to none discernible difference between meshes, which makes measures that complex not useful in this context.
+
+
+
+![image](https://github.com/Seventyy/CMGT_advenced_tools/assets/48164890/691f603c-b2a8-4009-85cf-323d709e020d)
