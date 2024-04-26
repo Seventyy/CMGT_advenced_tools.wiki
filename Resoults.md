@@ -6,6 +6,14 @@ Animating foliage can be a complex task in game development and there is a numbe
 
 Project is crated in 2D, using the Godot game engine and making use of MultiMeshInstance2D. Foliage consists of only grass, each grass blade is a separate instance of a mesh. Wind is a noise texture scrolling through the world and displacing grass meshes accordingly. Each grass blade bends in shape of quadratic function, depending on wind strength at given time at that point. Color of the blades also shits slightly depending on wind, grass blades squash a bit as well. The wind texture is a variation of cellular noise with a few octaves and domain warping. Grass blades do not use a texture, instead have a slight gradient to them, also applied by the shader. Shader allows to adjust wind direction, speed, frequency, winds affect on vertical and horizontal aspect of grass movement and more.
 
+# Test setup
+
+Tests were run all my personal laptop, IdeaPad 5i Pro Gen 6, equipped with Intel Core 11300H, NVIDIA GeForce MX450 and running a fairly clean install of Windows. The program was tested in a maximized window on a Full HD monitor, with no major programs running in the background. The frame rate has been unlocked to use 100% of graphics computing power. 
+
+For testing the performance I have written a custom profiler in Godot. Its job was to test every combination of 7 meshes and 7 amounts of grass blades. Each test was run for 15 seconds, then another mesh was substituted and that configuration was run for 15 seconds. After testing 7 meshes program increased the amount of grass blades to the next value and tested all the meshes again, 7 times. The whole process has been repeated 8 times in a row to minimize discrepancies between runs. To minimize the effects of thermal throttling on test results the program also run for 10 minutes before gathering data. The results of all eight runs of the profiler were averaged Unsaved to a .csv file. The entire profiling process took around two hours.
+
+Placement of the grass meshes was excluded from tests but the placement was seeded to guarantee accurate results.
+
 # Comparing mesh complexity vs performance and visual appeal
 
 I have created seven different meshes for the grass blades and tested each one for visual appeal and performance. Below are those seven different complexities of grass blade with corresponding vertex count.
