@@ -14,6 +14,8 @@ For testing the performance I have written a custom profiler in Godot. Its job w
 
 Placement of the grass meshes was excluded from tests but the placement was seeded to guarantee accurate results.
 
+The base for the test was 17 vertices and 10,000 meshes; this is what I found the most visually appealing. Other vertex counts and mesh counts were chosen to be 2, 4 and 8 times smaller and larger, making it seven each.
+
 # Comparing mesh complexity vs performance and visual appeal
 
 I have created seven different meshes for the grass blades and tested each one for visual appeal and performance. Below are those seven different complexities of grass blade with corresponding vertex count.
